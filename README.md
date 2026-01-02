@@ -1,0 +1,1 @@
+# Earthquake-magnitude-and-depth-prediction
